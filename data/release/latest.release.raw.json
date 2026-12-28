@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 446,
       "digest": "sha256:c0dd0cdb2374fefcfdbfef2a4e16af4c09a6c9be46c587f71d0e1cad85c31ed5",
-      "download_count": 25,
+      "download_count": 26,
       "created_at": "2026-12-03T04:23:10Z",
       "updated_at": "2026-12-03T04:23:10Z",
       "browser_download_url": "https://github.com/gitkb/meta/releases/download/v0.4.1/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8520815,
       "digest": "sha256:7568d2691bf2aeb18ff4bd43b1a033ddb24f81967e5a5e11ef41adac724559b3",
-      "download_count": 145,
+      "download_count": 147,
       "created_at": "2026-12-03T04:23:11Z",
       "updated_at": "2026-12-03T04:23:35Z",
       "browser_download_url": "https://github.com/gitkb/meta/releases/download/v0.4.1/meta-darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:2799a5096b2e2bf87d2124ad1e42f106f3d5b9c122be3bb933ff95dd29e060b7",
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2026-12-03T04:23:10Z",
       "updated_at": "2026-12-03T04:23:10Z",
       "browser_download_url": "https://github.com/gitkb/meta/releases/download/v0.4.1/meta-darwin-arm64.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:c9a5f2a45b944159cd40c32d225878008529d9f027b429b4b7a9387e37a9a5fb",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-03T04:23:10Z",
       "updated_at": "2026-12-03T04:23:10Z",
       "browser_download_url": "https://github.com/gitkb/meta/releases/download/v0.4.1/meta-darwin-x64.tar.gz.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 9178740,
       "digest": "sha256:3be644fa5482885c413f67213b43800b9df01353a9a8af788ccbaf9b93bd56c2",
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2026-12-03T04:23:11Z",
       "updated_at": "2026-12-03T04:23:36Z",
       "browser_download_url": "https://github.com/gitkb/meta/releases/download/v0.4.1/meta-linux-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:925d04ed0c7b0a2fdb5ed95aebe8f6342dbedb048f250f79c1dfa940486a1875",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-12-03T04:23:11Z",
       "updated_at": "2026-12-03T04:23:11Z",
       "browser_download_url": "https://github.com/gitkb/meta/releases/download/v0.4.1/meta-linux-arm64.tar.gz.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9634767,
       "digest": "sha256:f107f85c57f1850dc5bbb770af6adec0806f9fea7fb9eacc5c3de22393134a36",
-      "download_count": 172,
+      "download_count": 174,
       "created_at": "2026-12-03T04:23:15Z",
       "updated_at": "2026-12-03T04:23:37Z",
       "browser_download_url": "https://github.com/gitkb/meta/releases/download/v0.4.1/meta-linux-x64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:bd4ea81b37a6626b01d0c6ae92fd8d338af75f5bd724aaac89382d7631f376c4",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-12-03T04:23:13Z",
       "updated_at": "2026-12-03T04:23:14Z",
       "browser_download_url": "https://github.com/gitkb/meta/releases/download/v0.4.1/meta-windows-x64.zip.sha256"
