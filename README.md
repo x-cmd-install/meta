@@ -14,11 +14,11 @@ x install meta
 
 ## Code insight
 
-Total: **48,557** lines of code across **129** files in the top 5 languages.
+Total: **48,607** lines of code across **129** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 47,076 | 1,998 | 3,590 | 111 |
+| Rust | 47,126 | 2,004 | 3,592 | 111 |
 | Sh | 422 | 65 | 53 | 3 |
 | Toml | 360 | 18 | 56 | 11 |
 | Python | 317 | 7 | 47 | 3 |
@@ -32,44 +32,44 @@ Total: **48,557** lines of code across **129** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.4.1` (2026-12-03)
-- **Last commit**: 2026-12-18
+- **Latest**: `v0.4.2` (2026-12-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 2,654 · **Forks**: 115 · **Open issues**: 155 · **Contributors**: 7
+- **Stars**: 2,667 · **Forks**: 116 · **Open issues**: 156 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 147 · **Open PRs**: 3 · **Closed issues**: 152 · **Open issues**: 3 · **Commits**: 371
+- **Releases**: 80 · **Merged PRs**: 149 · **Open PRs**: 3 · **Closed issues**: 152 · **Open issues**: 4 · **Commits**: 373
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 29 | 6 | 3 | 0 | 1 | 6 |
-| last60d | 2026-11-01 | 29 | 6 | 3 | 0 | 2 | 70 |
-| 90d | 2026-10-02 | 29 | 6 | 3 | 0 | 2 | 109 |
-| last180d | 2026-07-04 | 29 | 6 | 3 | 0 | 2 | 110 |
-| 360d | 2026-01-05 | 29 | 6 | 3 | 0 | 2 | 268 |
-| last720d | 2025-01-10 | 29 | 6 | 3 | 4 | 3 | 347 |
+| 30d | 2026-12-02 | 30 | 8 | 3 | 0 | 2 | 8 |
+| last60d | 2026-11-02 | 30 | 8 | 3 | 0 | 3 | 72 |
+| 90d | 2026-10-03 | 30 | 8 | 3 | 0 | 3 | 111 |
+| last180d | 2026-07-05 | 30 | 8 | 3 | 0 | 3 | 112 |
+| 360d | 2026-01-06 | 30 | 8 | 3 | 0 | 3 | 270 |
+| last720d | 2025-01-11 | 30 | 8 | 3 | 4 | 4 | 349 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/gitkb/meta/releases/download/v0.4.1/checksums.txt) | 446 B | `other` |
-| [meta-darwin-arm64.tar.gz](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-darwin-arm64.tar.gz) | 8.1 MiB | `native/darwin/arm64` |
-| [meta-darwin-arm64.tar.gz.sha256](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-darwin-arm64.tar.gz.sha256) | 91 B | `native/darwin/arm64` |
-| [meta-darwin-x64.tar.gz](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-darwin-x64.tar.gz) | 8.6 MiB | `native/darwin/x64` |
-| [meta-darwin-x64.tar.gz.sha256](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-darwin-x64.tar.gz.sha256) | 89 B | `native/darwin/x64` |
-| [meta-linux-arm64.tar.gz](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-linux-arm64.tar.gz) | 8.8 MiB | `native/linux/arm64` |
-| [meta-linux-arm64.tar.gz.sha256](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-linux-arm64.tar.gz.sha256) | 90 B | `native/linux/arm64` |
-| [meta-linux-x64.tar.gz](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-linux-x64.tar.gz) | 9.2 MiB | `native/unknown` |
-| [meta-linux-x64.tar.gz.sha256](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-linux-x64.tar.gz.sha256) | 88 B | `other` |
-| [meta-windows-x64.zip](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-windows-x64.zip) | 7.5 MiB | `native/win/x64` |
-| [meta-windows-x64.zip.sha256](https://github.com/gitkb/meta/releases/download/v0.4.1/meta-windows-x64.zip.sha256) | 88 B | `native/win/x64` |
+| [checksums.txt](https://github.com/gitkb/meta/releases/download/v0.4.2/checksums.txt) | 446 B | `other` |
+| [meta-darwin-arm64.tar.gz](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-darwin-arm64.tar.gz) | 8.2 MiB | `native/darwin/arm64` |
+| [meta-darwin-arm64.tar.gz.sha256](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-darwin-arm64.tar.gz.sha256) | 91 B | `native/darwin/arm64` |
+| [meta-darwin-x64.tar.gz](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-darwin-x64.tar.gz) | 8.7 MiB | `native/darwin/x64` |
+| [meta-darwin-x64.tar.gz.sha256](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-darwin-x64.tar.gz.sha256) | 89 B | `native/darwin/x64` |
+| [meta-linux-arm64.tar.gz](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-linux-arm64.tar.gz) | 8.8 MiB | `native/linux/arm64` |
+| [meta-linux-arm64.tar.gz.sha256](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-linux-arm64.tar.gz.sha256) | 90 B | `native/linux/arm64` |
+| [meta-linux-x64.tar.gz](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-linux-x64.tar.gz) | 9.2 MiB | `native/unknown` |
+| [meta-linux-x64.tar.gz.sha256](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-linux-x64.tar.gz.sha256) | 88 B | `other` |
+| [meta-windows-x64.zip](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-windows-x64.zip) | 7.6 MiB | `native/win/x64` |
+| [meta-windows-x64.zip.sha256](https://github.com/gitkb/meta/releases/download/v0.4.2/meta-windows-x64.zip.sha256) | 88 B | `native/win/x64` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for meta lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:39:55Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:59:41Z._
