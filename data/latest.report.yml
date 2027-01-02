@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.4.2"
   latestRelease: "v0.4.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:59:33Z
+  collectedAt: 2027-01-02T07:19:04Z
 timeline:
   created: 2016-12-14
   lastCommit: 2026-12-31
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-31
   lastPrerelease: 
 popularity:
-  star: 2667
+  star: 2674
   watcher: 24
   fork: 116
   release: 80
@@ -32,15 +32,15 @@ language:
 totalBytes: 2675459
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 30
-    mergedPR: 8
-    openPR: 3
+    mergedPR: 7
+    openPR: 2
     closedIssue: 0
     openIssue: 2
     commit: 8
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 30
     mergedPR: 8
     openPR: 3
@@ -48,7 +48,7 @@ recent:
     openIssue: 3
     commit: 72
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 30
     mergedPR: 8
     openPR: 3
@@ -56,7 +56,7 @@ recent:
     openIssue: 3
     commit: 111
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 30
     mergedPR: 8
     openPR: 3
@@ -64,7 +64,7 @@ recent:
     openIssue: 3
     commit: 112
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 30
     mergedPR: 8
     openPR: 3
@@ -72,7 +72,7 @@ recent:
     openIssue: 3
     commit: 270
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 30
     mergedPR: 8
     openPR: 3
@@ -88,7 +88,7 @@ total:
   commit: 373
 ---
 path: /home/runner/.x-repo/github.com/gitkb/meta
-collectedAt: 2027-01-01T07:59:35Z
+collectedAt: 2027-01-02T07:19:06Z
 loc:
   Rust:
     code: 47126
@@ -153,4 +153,4 @@ total:
 ---
 
 ---
-{"id":505896717,"author":{"login":"gitkb-dependency-updates[bot]","id":356459325,"node_id":"BOT_kgDOFT8jPQ","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBI3oSs4eJ18N","tag_name":"v0.4.2","target_commitish":"3c37298f6a4a2b8eefc5920efcdd2bd8832cc783","name":"v0.4.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T22:23:58Z","updated_at":"2026-12-31T22:44:52Z","published_at":"2026-12-31T22:31:28Z","assets":[{"id":980588188,"node_id":"RA_kwDOBI3oSs46cpac","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain","state":"uploaded","size":446,"digest":"sha256:f6a664d44c4365830703bfb800e58990e46210a0cf61221e998e02e22e28cc3d","download_count":3,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588189,"node_id":"RA_kwDOBI3oSs46cpad","name":"meta-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":8558294,"digest":"sha256:4d52b33a55571450dc9a64aff32a15288d107c5133b3d235f2068be2fc2d2a34","download_count":5,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:41Z"},{"id":980588181,"node_id":"RA_kwDOBI3oSs46cpaV","name":"meta-darwin-arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":91,"digest":"sha256:a1bbdc940593ab21c929ab4bb75c065d27499f2a17394aff79d49e4fc0a9c36f","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588190,"node_id":"RA_kwDOBI3oSs46cpae","name":"meta-darwin-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9080292,"digest":"sha256:45f59054f6a553f7e4e84f85e8fbd46631133017f3f5449f4a50f36a3eb20112","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:41Z"},{"id":980588184,"node_id":"RA_kwDOBI3oSs46cpaY","name":"meta-darwin-x64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":89,"digest":"sha256:c7c5893959ef86cfef6c93b186ffd015c9932ad852cd6bb46c82ac8a33e718e8","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588191,"node_id":"RA_kwDOBI3oSs46cpaf","name":"meta-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9204170,"digest":"sha256:59833169393b378d884500dbff31be16462c1dee9363a1528ff488cc0463ac99","download_count":5,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:52Z"},{"id":980588187,"node_id":"RA_kwDOBI3oSs46cpab","name":"meta-linux-arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":90,"digest":"sha256:1db7db2f30f00f7731716908c4754d98453c8877a3e02f44450216d8b6d7e221","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588178,"node_id":"RA_kwDOBI3oSs46cpaS","name":"meta-linux-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9655276,"digest":"sha256:70fd880c6a5a1dedde0302b693ae03301daff996c6f8d638432a4722a7650af2","download_count":6,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:42Z"},{"id":980588175,"node_id":"RA_kwDOBI3oSs46cpaP","name":"meta-linux-x64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":88,"digest":"sha256:60d25a06fbde24f2104fdb6579861da2ef768e17703301b81c0ec8351e121ebe","download_count":5,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588177,"node_id":"RA_kwDOBI3oSs46cpaR","name":"meta-windows-x64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7917851,"digest":"sha256:1f62e0c79019ee2558c9c217c9737d6503b512000465c9ad59b3d5724ad1feee","download_count":6,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:41Z"},{"id":980588186,"node_id":"RA_kwDOBI3oSs46cpaa","name":"meta-windows-x64.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":88,"digest":"sha256:18de9e418da05098ffe4c9986c8f38221125cac16826d2085c3d5364abab55f9","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"}],"body":"## [0.4.2](https://github.com/gitkb/meta/compare/v0.4.1...v0.4.2) (2026-12-31)\n\n\n### Features\n\n* **project:** return a strict linked Git inventory in one project listing ([#354](https://github.com/gitkb/meta/issues/354)) ([cc521fb](https://github.com/gitkb/meta/commit/cc521fbb429c11f4e55daa62bcda929f9e4bb224))\n\n\n### Bug Fixes\n\n* **worktree:** preserve primary checkout repair for a separate Git di… ([dba1b45](https://github.com/gitkb/meta/commit/dba1b45239a641df5c601ed82db3188a5099ace3))\n* **worktree:** recognize linked checkouts of bare repositories ([dba1b45](https://github.com/gitkb/meta/commit/dba1b45239a641df5c601ed82db3188a5099ace3))\n* **worktree:** recognize linked checkouts of bare repositories ([#361](https://github.com/gitkb/meta/issues/361)) ([dba1b45](https://github.com/gitkb/meta/commit/dba1b45239a641df5c601ed82db3188a5099ace3))"}
+{"id":505896717,"author":{"login":"gitkb-dependency-updates[bot]","id":356459325,"node_id":"BOT_kgDOFT8jPQ","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBI3oSs4eJ18N","tag_name":"v0.4.2","target_commitish":"3c37298f6a4a2b8eefc5920efcdd2bd8832cc783","name":"v0.4.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T22:23:58Z","updated_at":"2026-12-31T22:44:52Z","published_at":"2026-12-31T22:31:28Z","assets":[{"id":980588188,"node_id":"RA_kwDOBI3oSs46cpac","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain","state":"uploaded","size":446,"digest":"sha256:f6a664d44c4365830703bfb800e58990e46210a0cf61221e998e02e22e28cc3d","download_count":3,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588189,"node_id":"RA_kwDOBI3oSs46cpad","name":"meta-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":8558294,"digest":"sha256:4d52b33a55571450dc9a64aff32a15288d107c5133b3d235f2068be2fc2d2a34","download_count":7,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:41Z"},{"id":980588181,"node_id":"RA_kwDOBI3oSs46cpaV","name":"meta-darwin-arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":91,"digest":"sha256:a1bbdc940593ab21c929ab4bb75c065d27499f2a17394aff79d49e4fc0a9c36f","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588190,"node_id":"RA_kwDOBI3oSs46cpae","name":"meta-darwin-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9080292,"digest":"sha256:45f59054f6a553f7e4e84f85e8fbd46631133017f3f5449f4a50f36a3eb20112","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:41Z"},{"id":980588184,"node_id":"RA_kwDOBI3oSs46cpaY","name":"meta-darwin-x64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":89,"digest":"sha256:c7c5893959ef86cfef6c93b186ffd015c9932ad852cd6bb46c82ac8a33e718e8","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588191,"node_id":"RA_kwDOBI3oSs46cpaf","name":"meta-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9204170,"digest":"sha256:59833169393b378d884500dbff31be16462c1dee9363a1528ff488cc0463ac99","download_count":8,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:52Z"},{"id":980588187,"node_id":"RA_kwDOBI3oSs46cpab","name":"meta-linux-arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":90,"digest":"sha256:1db7db2f30f00f7731716908c4754d98453c8877a3e02f44450216d8b6d7e221","download_count":4,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588178,"node_id":"RA_kwDOBI3oSs46cpaS","name":"meta-linux-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9655276,"digest":"sha256:70fd880c6a5a1dedde0302b693ae03301daff996c6f8d638432a4722a7650af2","download_count":13,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:42Z"},{"id":980588175,"node_id":"RA_kwDOBI3oSs46cpaP","name":"meta-linux-x64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":88,"digest":"sha256:60d25a06fbde24f2104fdb6579861da2ef768e17703301b81c0ec8351e121ebe","download_count":7,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"},{"id":980588177,"node_id":"RA_kwDOBI3oSs46cpaR","name":"meta-windows-x64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7917851,"digest":"sha256:1f62e0c79019ee2558c9c217c9737d6503b512000465c9ad59b3d5724ad1feee","download_count":9,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:41Z"},{"id":980588186,"node_id":"RA_kwDOBI3oSs46cpaa","name":"meta-windows-x64.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":88,"digest":"sha256:18de9e418da05098ffe4c9986c8f38221125cac16826d2085c3d5364abab55f9","download_count":5,"created_at":"2026-12-31T22:44:40Z","updated_at":"2026-12-31T22:44:40Z"}],"body":"## [0.4.2](https://github.com/gitkb/meta/compare/v0.4.1...v0.4.2) (2026-12-31)\n\n\n### Features\n\n* **project:** return a strict linked Git inventory in one project listing ([#354](https://github.com/gitkb/meta/issues/354)) ([cc521fb](https://github.com/gitkb/meta/commit/cc521fbb429c11f4e55daa62bcda929f9e4bb224))\n\n\n### Bug Fixes\n\n* **worktree:** preserve primary checkout repair for a separate Git di… ([dba1b45](https://github.com/gitkb/meta/commit/dba1b45239a641df5c601ed82db3188a5099ace3))\n* **worktree:** recognize linked checkouts of bare repositories ([dba1b45](https://github.com/gitkb/meta/commit/dba1b45239a641df5c601ed82db3188a5099ace3))\n* **worktree:** recognize linked checkouts of bare repositories ([#361](https://github.com/gitkb/meta/issues/361)) ([dba1b45](https://github.com/gitkb/meta/commit/dba1b45239a641df5c601ed82db3188a5099ace3))"}
